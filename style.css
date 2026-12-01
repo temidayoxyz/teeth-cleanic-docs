@@ -11,7 +11,6 @@ section { margin-block-start: 2.25rem; }
 li + li { margin-block-start: .4rem; }
 a { color: #254b36; text-underline-offset: .18em; }
 form { display: grid; gap: .5rem; margin-block-start: 1.5rem; }
-form[hidden] { display: none; }
 label { font-weight: 600; margin-block-start: .6rem; }
 input, textarea, button { box-sizing: border-box; padding: .75rem; font: inherit; border: 1px solid #68766d; border-radius: .5rem; }
 input, textarea { width: 100%; color: inherit; background: white; }
